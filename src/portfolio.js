@@ -316,7 +316,7 @@ const publicationInfo = {
     {
       schoolName: "Journal Papers:",
       descBullets: [
-        "<u>Huynh, N. M., Cao, H. G., <u>Dao, C. T.</u>, & Wu, I.-C. (2026).\
+        "Huynh, N. M., Cao, H. G., <u>Dao, C. T.</u>, & Wu, I.-C. (2026).\
         <a href='https://doi.org/10.22144/ctujoisd.2026.055' target='_blank'>Multi-agent training for Pommerman: Curriculum learning and population-based self-play approach</a>. \
         <i>CTU Journal of Innovation and Sustainable Development</i>, 18(Special issue: ISDS), 67-77.",
 
