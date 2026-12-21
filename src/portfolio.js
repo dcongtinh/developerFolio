@@ -209,6 +209,7 @@ const projectsInfo = {
     {
       // schoolName: "Research:",
       descBullets: [
+        "2026/08 – Now: <b>Decoding Clues in the Development of Glaucoma: A Method for Applying Causal Deep Learning to Multicenter Multimodal Ophthalmology Data</b>. National Yang Ming Chiao Tung University (NYCU).",
         "2024/09 – 2025/03: <b>Large Language Multimodal Models For 5-Year Chronic Disease Cohort Prediction Using EHR Data</b>. Far Eastern Memorial Hospital (FEMH) & National Yang Ming Chiao Tung University (NYCU).",
         "2020/06 – 2020/12: <b>Practice Management Information System Integrating Attendance With Face Recognition</b>. <i>Hệ thống thông tin quản lý thực hành tích hợp điểm danh bằng nhận diện khuôn mặt</i> (article in Vietnamese with an abstract in English).",
         "2019/12 – 2020/04: <b>Using binning method to improve disease diagnosis efficiency of machine learning models on Metagenomic data</b>. <i>Sử dụng phương pháp binning để nâng cao hiệu quả chẩn đoán bệnh của các mô hình máy học trên dữ liệu Metagenomic</i> (article in Vietnamese with an abstract in English)."
@@ -315,6 +316,10 @@ const publicationInfo = {
     {
       schoolName: "Journal Papers:",
       descBullets: [
+        "<u>Huynh, N. M., Cao, H. G., <u>Dao, C. T.</u>, & Wu, I.-C. (2026).\
+        <a href='https://doi.org/10.22144/ctujoisd.2026.055' target='_blank'>Multi-agent training for Pommerman: Curriculum learning and population-based self-play approach</a>. \
+        <i>CTU Journal of Innovation and Sustainable Development</i>, 18(Special issue: ISDS), 67-77.",
+
         "<u>Dao, C. T.</u>, Phan, N. M. T., Ding, J. E., Wu, C., Restrepo, D., Luo, D., ..., Peng, W. C., ... & Hung, F. M. (2025).\
         <a href='https://doi.org/10.1007/s13755-025-00396-w' target='_blank'>CURENet: combining unified representations for efficient chronic disease prediction</a>. \
         <i>Health Information Science and Systems</i>, 14(1), 7.",
